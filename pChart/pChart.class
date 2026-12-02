@@ -2724,9 +2724,9 @@
           {
            $Plot++;
            if ( $Plot % 2 == 1 )
-            $Plots = $Value2;
+            $Plots[] = $Value2;
            else
-            $Plots = $Value2+$i;
+            $Plots[] = $Value2+$i;
           }
          imagefilledpolygon($this->Picture,$Plots,(count($Plots)+1)/2,$C_GraphLo);
 
